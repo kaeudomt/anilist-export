@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-25T21:53:51Z",
+  "refreshed_at_utc": "2026-12-26T20:43:15Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
-  "total_entries": 191,
-  "completed_count": 71,
-  "currently_watching_count": 3,
+  "total_entries": 193,
+  "completed_count": 73,
+  "currently_watching_count": 1,
   "status_counts": {
-    "COMPLETED": 71,
-    "CURRENT": 3,
+    "COMPLETED": 73,
+    "CURRENT": 1,
     "DROPPED": 6,
     "PAUSED": 1,
-    "PLANNING": 110,
+    "PLANNING": 112,
     "REPEATING": 0
   },
   "rated_entries": 75,
-  "mean_score": 6.923,
+  "mean_score": 6.929,
   "median_score": 7.4,
   "score_distribution": [
     {
@@ -73,11 +73,7 @@
     },
     {
       "score": 6,
-      "count": 3
-    },
-    {
-      "score": 6.1,
-      "count": 1
+      "count": 4
     },
     {
       "score": 6.3,
@@ -105,11 +101,11 @@
     },
     {
       "score": 7.3,
-      "count": 2
+      "count": 1
     },
     {
       "score": 7.4,
-      "count": 2
+      "count": 3
     },
     {
       "score": 7.5,
@@ -118,10 +114,6 @@
     {
       "score": 7.6,
       "count": 3
-    },
-    {
-      "score": 7.7,
-      "count": 1
     },
     {
       "score": 7.8,
@@ -137,7 +129,7 @@
     },
     {
       "score": 8.2,
-      "count": 2
+      "count": 3
     },
     {
       "score": 8.3,
@@ -324,6 +316,34 @@
   ],
   "recently_completed": [
     {
+      "media_id": 186742,
+      "title": "A Certain Dark Item",
+      "status": "COMPLETED",
+      "score": 6,
+      "progress": 11,
+      "episode_count": 11,
+      "completed_at": {
+        "year": 2026,
+        "month": 12,
+        "day": 26
+      },
+      "site_url": "https://anilist.co/anime/186742"
+    },
+    {
+      "media_id": 2167,
+      "title": "Clannad",
+      "status": "COMPLETED",
+      "score": 8.2,
+      "progress": 23,
+      "episode_count": 23,
+      "completed_at": {
+        "year": 2026,
+        "month": 12,
+        "day": 26
+      },
+      "site_url": "https://anilist.co/anime/2167"
+    },
+    {
       "media_id": 206401,
       "title": "FX Fighter Kurumi-chan",
       "status": "COMPLETED",
@@ -341,7 +361,7 @@
       "media_id": 171627,
       "title": "Chainsaw Man – The Movie: Reze Arc",
       "status": "COMPLETED",
-      "score": 7.6,
+      "score": 7.4,
       "progress": 1,
       "episode_count": 1,
       "completed_at": {
@@ -369,7 +389,7 @@
       "media_id": 127230,
       "title": "Chainsaw Man",
       "status": "COMPLETED",
-      "score": 7.7,
+      "score": 7.6,
       "progress": 12,
       "episode_count": 12,
       "completed_at": {
@@ -434,57 +454,9 @@
         "day": 21
       },
       "site_url": "https://anilist.co/anime/207327"
-    },
-    {
-      "media_id": 114744,
-      "title": "Marulk's Daily Life",
-      "status": "COMPLETED",
-      "score": 6.5,
-      "progress": 4,
-      "episode_count": 4,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 20
-      },
-      "site_url": "https://anilist.co/anime/114744"
-    },
-    {
-      "media_id": 100643,
-      "title": "Made in Abyss: Dawn of the Deep Soul",
-      "status": "COMPLETED",
-      "score": 10,
-      "progress": 1,
-      "episode_count": 1,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 20
-      },
-      "site_url": "https://anilist.co/anime/100643"
     }
   ],
   "currently_watching": [
-    {
-      "media_id": 186742,
-      "title": "A Certain Dark Item",
-      "status": "CURRENT",
-      "score": 6.1,
-      "progress": 10,
-      "episode_count": 11,
-      "completed_at": null,
-      "site_url": "https://anilist.co/anime/186742"
-    },
-    {
-      "media_id": 2167,
-      "title": "Clannad",
-      "status": "CURRENT",
-      "score": 7.3,
-      "progress": 16,
-      "episode_count": 23,
-      "completed_at": null,
-      "site_url": "https://anilist.co/anime/2167"
-    },
     {
       "media_id": 191656,
       "title": "Even the Student Council Has Its Holes!",
@@ -520,15 +492,15 @@
     {
       "year": 2026,
       "started": 41,
-      "completed": 39
+      "completed": 41
     }
   ],
   "ratings_by_release_year": [
     {
       "year": 2007,
       "rated_entries": 1,
-      "mean_score": 7.3,
-      "median_score": 7.3
+      "mean_score": 8.2,
+      "median_score": 8.2
     },
     {
       "year": 2008,
@@ -617,7 +589,7 @@
     {
       "year": 2022,
       "rated_entries": 11,
-      "mean_score": 7.127,
+      "mean_score": 7.118,
       "median_score": 7.6
     },
     {
@@ -635,13 +607,13 @@
     {
       "year": 2025,
       "rated_entries": 14,
-      "mean_score": 5.921,
+      "mean_score": 5.907,
       "median_score": 6.8
     },
     {
       "year": 2026,
       "rated_entries": 13,
-      "mean_score": 5.523,
+      "mean_score": 5.515,
       "median_score": 5.4
     }
   ]

@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-25T21:53:51Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-26T20:43:15Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **191**
-- Completed: **71**
-- Currently watching: **3**
+- Total entries: **193**
+- Completed: **73**
+- Currently watching: **1**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.923 / 7.4**
+- Mean / median of positive personal scores: **6.929 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 110, REPEATING 0.
+Status counts: COMPLETED 73, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 112, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -33,22 +33,20 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 110, REPEA
 
 ## Currently watching
 
-- A Certain Dark Item: episode 10/11; 6.1.
-- Clannad: episode 16/23; 7.3.
 - Even the Student Council Has Its Holes!: episode 11/12; 4.
 
 ## Recently completed
 
+- 2026-12-26: A Certain Dark Item (6).
+- 2026-12-26: Clannad (8.2).
 - 2026-12-18: FX Fighter Kurumi-chan (6).
-- 2026-12-12: Chainsaw Man – The Movie: Reze Arc (7.6).
+- 2026-12-12: Chainsaw Man – The Movie: Reze Arc (7.4).
 - 2026-12-02: Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho (6.5).
-- 2026-12-02: Chainsaw Man (7.7).
+- 2026-12-02: Chainsaw Man (7.6).
 - 2026-11-28: Rascal Does Not Dream of a Dreaming Girl (5.5).
 - 2026-11-15: Rascal Does Not Dream of Bunny Girl Senpai (7.2).
 - 2026-10-25: Made in Abyss: The Golden City of the Scorching Sun (8.5).
 - 2026-10-21: To You in the Beyond (7).
-- 2026-10-20: Marulk's Daily Life (6.5).
-- 2026-10-20: Made in Abyss: Dawn of the Deep Soul (10).
 
 ## Score distribution
 
@@ -67,23 +65,21 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 110, REPEA
 | 5.4 | 1 |
 | 5.5 | 1 |
 | 5.8 | 1 |
-| 6 | 3 |
-| 6.1 | 1 |
+| 6 | 4 |
 | 6.3 | 1 |
 | 6.5 | 4 |
 | 6.6 | 2 |
 | 6.8 | 3 |
 | 7 | 3 |
 | 7.2 | 1 |
-| 7.3 | 2 |
-| 7.4 | 2 |
+| 7.3 | 1 |
+| 7.4 | 3 |
 | 7.5 | 4 |
 | 7.6 | 3 |
-| 7.7 | 1 |
 | 7.8 | 3 |
 | 7.9 | 1 |
 | 8 | 3 |
-| 8.2 | 2 |
+| 8.2 | 3 |
 | 8.3 | 1 |
 | 8.4 | 2 |
 | 8.5 | 6 |
@@ -105,13 +101,13 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 41 | 39 |
+| 2026 | 41 | 41 |
 
 ## Ratings by release year
 
 | Release year | Rated entries | Mean | Median |
 | ---: | ---: | ---: | ---: |
-| 2007 | 1 | 7.3 | 7.3 |
+| 2007 | 1 | 8.2 | 8.2 |
 | 2008 | 1 | 9.2 | 9.2 |
 | 2009 | 1 | 7.4 | 7.4 |
 | 2010 | 2 | 7.0 | 7.0 |
@@ -126,8 +122,8 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2019 | 3 | 7.833 | 8 |
 | 2020 | 4 | 7.925 | 7.95 |
 | 2021 | 4 | 7.275 | 7.4 |
-| 2022 | 11 | 7.127 | 7.6 |
+| 2022 | 11 | 7.118 | 7.6 |
 | 2023 | 4 | 7.9 | 7.55 |
 | 2024 | 3 | 7.533 | 7.5 |
-| 2025 | 14 | 5.921 | 6.8 |
-| 2026 | 13 | 5.523 | 5.4 |
+| 2025 | 14 | 5.907 | 6.8 |
+| 2026 | 13 | 5.515 | 5.4 |
