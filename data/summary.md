@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-26T20:43:15Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-27T21:20:01Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **193**
-- Completed: **73**
+- Total entries: **196**
+- Completed: **74**
 - Currently watching: **1**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.929 / 7.4**
+- Mean / median of positive personal scores: **6.936 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 73, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 112, REPEATING 0.
+Status counts: COMPLETED 74, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 114, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -33,10 +33,11 @@ Status counts: COMPLETED 73, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 112, REPEA
 
 ## Currently watching
 
-- Even the Student Council Has Its Holes!: episode 11/12; 4.
+- Clannad: After Story: episode 4/24; unrated.
 
 ## Recently completed
 
+- 2026-12-27: Even the Student Council Has Its Holes! (4.5).
 - 2026-12-26: A Certain Dark Item (6).
 - 2026-12-26: Clannad (8.2).
 - 2026-12-18: FX Fighter Kurumi-chan (6).
@@ -46,7 +47,6 @@ Status counts: COMPLETED 73, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 112, REPEA
 - 2026-11-28: Rascal Does Not Dream of a Dreaming Girl (5.5).
 - 2026-11-15: Rascal Does Not Dream of Bunny Girl Senpai (7.2).
 - 2026-10-25: Made in Abyss: The Golden City of the Scorching Sun (8.5).
-- 2026-10-21: To You in the Beyond (7).
 
 ## Score distribution
 
@@ -56,9 +56,9 @@ Status counts: COMPLETED 73, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 112, REPEA
 | 2.3 | 1 |
 | 2.8 | 1 |
 | 3.5 | 2 |
-| 4 | 2 |
+| 4 | 1 |
 | 4.2 | 2 |
-| 4.5 | 2 |
+| 4.5 | 3 |
 | 4.8 | 1 |
 | 5 | 1 |
 | 5.2 | 1 |
@@ -101,7 +101,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 41 | 41 |
+| 2026 | 42 | 42 |
 
 ## Ratings by release year
 
@@ -126,4 +126,4 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 4 | 7.9 | 7.55 |
 | 2024 | 3 | 7.533 | 7.5 |
 | 2025 | 14 | 5.907 | 6.8 |
-| 2026 | 13 | 5.515 | 5.4 |
+| 2026 | 13 | 5.554 | 5.4 |

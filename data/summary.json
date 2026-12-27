@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-26T20:43:15Z",
+  "refreshed_at_utc": "2026-12-27T21:20:01Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
-  "total_entries": 193,
-  "completed_count": 73,
+  "total_entries": 196,
+  "completed_count": 74,
   "currently_watching_count": 1,
   "status_counts": {
-    "COMPLETED": 73,
+    "COMPLETED": 74,
     "CURRENT": 1,
     "DROPPED": 6,
     "PAUSED": 1,
-    "PLANNING": 112,
+    "PLANNING": 114,
     "REPEATING": 0
   },
   "rated_entries": 75,
-  "mean_score": 6.929,
+  "mean_score": 6.936,
   "median_score": 7.4,
   "score_distribution": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "score": 4,
-      "count": 2
+      "count": 1
     },
     {
       "score": 4.2,
@@ -45,7 +45,7 @@
     },
     {
       "score": 4.5,
-      "count": 2
+      "count": 3
     },
     {
       "score": 4.8,
@@ -316,6 +316,20 @@
   ],
   "recently_completed": [
     {
+      "media_id": 191656,
+      "title": "Even the Student Council Has Its Holes!",
+      "status": "COMPLETED",
+      "score": 4.5,
+      "progress": 12,
+      "episode_count": 12,
+      "completed_at": {
+        "year": 2026,
+        "month": 12,
+        "day": 27
+      },
+      "site_url": "https://anilist.co/anime/191656"
+    },
+    {
       "media_id": 186742,
       "title": "A Certain Dark Item",
       "status": "COMPLETED",
@@ -440,32 +454,18 @@
         "day": 25
       },
       "site_url": "https://anilist.co/anime/114745"
-    },
-    {
-      "media_id": 207327,
-      "title": "To You in the Beyond",
-      "status": "COMPLETED",
-      "score": 7,
-      "progress": 1,
-      "episode_count": 1,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 21
-      },
-      "site_url": "https://anilist.co/anime/207327"
     }
   ],
   "currently_watching": [
     {
-      "media_id": 191656,
-      "title": "Even the Student Council Has Its Holes!",
+      "media_id": 4181,
+      "title": "Clannad: After Story",
       "status": "CURRENT",
-      "score": 4,
-      "progress": 11,
-      "episode_count": 12,
+      "score": 0,
+      "progress": 4,
+      "episode_count": 24,
       "completed_at": null,
-      "site_url": "https://anilist.co/anime/191656"
+      "site_url": "https://anilist.co/anime/4181"
     }
   ],
   "viewing_statistics_by_year": [
@@ -491,8 +491,8 @@
     },
     {
       "year": 2026,
-      "started": 41,
-      "completed": 41
+      "started": 42,
+      "completed": 42
     }
   ],
   "ratings_by_release_year": [
@@ -613,7 +613,7 @@
     {
       "year": 2026,
       "rated_entries": 13,
-      "mean_score": 5.515,
+      "mean_score": 5.554,
       "median_score": 5.4
     }
   ]
