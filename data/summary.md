@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-27T21:20:01Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-29T00:53:29Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -8,13 +8,13 @@ For questions about every title or detailed metadata, see [anime-list.json](anim
 
 - Total entries: **196**
 - Completed: **74**
-- Currently watching: **1**
+- Currently watching: **2**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
 - Mean / median of positive personal scores: **6.936 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 74, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 114, REPEATING 0.
+Status counts: COMPLETED 74, CURRENT 2, DROPPED 6, PAUSED 1, PLANNING 113, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -33,7 +33,8 @@ Status counts: COMPLETED 74, CURRENT 1, DROPPED 6, PAUSED 1, PLANNING 114, REPEA
 
 ## Currently watching
 
-- Clannad: After Story: episode 4/24; unrated.
+- Clannad: After Story: episode 8/24; unrated.
+- Nichijou - My Ordinary Life: episode 1/26; unrated.
 
 ## Recently completed
 
@@ -101,7 +102,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 42 | 42 |
+| 2026 | 43 | 42 |
 
 ## Ratings by release year
 

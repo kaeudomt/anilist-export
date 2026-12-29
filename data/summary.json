@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-27T21:20:01Z",
+  "refreshed_at_utc": "2026-12-29T00:53:29Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
   "total_entries": 196,
   "completed_count": 74,
-  "currently_watching_count": 1,
+  "currently_watching_count": 2,
   "status_counts": {
     "COMPLETED": 74,
-    "CURRENT": 1,
+    "CURRENT": 2,
     "DROPPED": 6,
     "PAUSED": 1,
-    "PLANNING": 114,
+    "PLANNING": 113,
     "REPEATING": 0
   },
   "rated_entries": 75,
@@ -462,10 +462,20 @@
       "title": "Clannad: After Story",
       "status": "CURRENT",
       "score": 0,
-      "progress": 4,
+      "progress": 8,
       "episode_count": 24,
       "completed_at": null,
       "site_url": "https://anilist.co/anime/4181"
+    },
+    {
+      "media_id": 10165,
+      "title": "Nichijou - My Ordinary Life",
+      "status": "CURRENT",
+      "score": 0,
+      "progress": 1,
+      "episode_count": 26,
+      "completed_at": null,
+      "site_url": "https://anilist.co/anime/10165"
     }
   ],
   "viewing_statistics_by_year": [
@@ -491,7 +501,7 @@
     },
     {
       "year": 2026,
-      "started": 42,
+      "started": 43,
       "completed": 42
     }
   ],
