@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-29T00:53:29Z",
+  "refreshed_at_utc": "2026-12-29T22:38:36Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
   "total_entries": 196,
@@ -462,7 +462,7 @@
       "title": "Clannad: After Story",
       "status": "CURRENT",
       "score": 0,
-      "progress": 8,
+      "progress": 15,
       "episode_count": 24,
       "completed_at": null,
       "site_url": "https://anilist.co/anime/4181"

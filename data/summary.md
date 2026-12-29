@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-29T00:53:29Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-29T22:38:36Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -33,7 +33,7 @@ Status counts: COMPLETED 74, CURRENT 2, DROPPED 6, PAUSED 1, PLANNING 113, REPEA
 
 ## Currently watching
 
-- Clannad: After Story: episode 8/24; unrated.
+- Clannad: After Story: episode 15/24; unrated.
 - Nichijou - My Ordinary Life: episode 1/26; unrated.
 
 ## Recently completed
